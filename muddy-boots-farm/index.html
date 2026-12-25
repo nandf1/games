@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Muddy Boots Farm</title>
+<meta name="description" content="A free farm learning game for children aged 3 to 8. Wash animals, milk the cow, shear the sheep, drive the tractor, count, spell and more.">
+<meta property="og:title" content="Muddy Boots Farm"><meta property="og:description" content="A free farm learning game for children aged 3 to 8. Wash animals, milk the cow, shear the sheep, drive the tractor, count, spell and more.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://nandf1.github.io/games/muddy-boots-farm/"><meta property="og:image" content="https://nandf1.github.io/games/muddy-boots-farm/icons/preview.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#5cc3f2"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Muddy Boots">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="gd">
+<linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--sky)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+<linearGradient id="gdown" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6c8" stop-opacity=".28"/><stop offset=".5" stop-color="#fff6c8" stop-opacity="0"/><stop offset="1" stop-color="#1d0a24" stop-opacity=".3"/></linearGradient>
+<linearGradient id="gfoot" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d0a24" stop-opacity="0"/><stop offset="1" stop-color="#1d0a24" stop-opacity=".3"/></linearGradient>
+<radialGradient id="gglow"><stop stop-color="#fff3b0" stop-opacity=".9"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient>
+</defs></svg>
+<div id="app">
+<header>
+<button id="home" class="rb" aria-label="Back to the farm" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></button>
+<h1 id="title"><span>Muddy Boots Farm</span></h1>
+<button id="album" class="rb" aria-label="My stickers"><svg viewBox="0 0 24 24"><path fill="#ffc72e" stroke="#fff8ea" d="M12 1.800l3.100 6.500 7.100.9-5.200 4.900 1.300 7L12 17.700l-6.300 3.400 1.300-7L1.800 9.200l7.100-.9z"/></svg><span id="stars">0</span></button>
+<button id="sound" class="rb" aria-pressed="true" aria-label="Voice and sounds"></button>
+<button id="grown" class="rb" aria-label="Grown-ups"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="8" cy="6" r="4"/><path d="M1 21c0-7 3-10 7-10s7 3 7 10z"/><circle cx="18" cy="12" r="2.800"/><path d="M16.500 21c0-3-.5-4-1-5 4-1.500 7 .5 7 5z"/></svg></button>
+</header>
+<main id="view"></main>
+</div>
+<script src="art.js"></script>
+<script src="core.js"></script>
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body></html>
