@@ -39,6 +39,10 @@ function route(keep){hush();artLeave();const h=location.hash.slice(1),G_=Object.
  if(G_)start(h,keep&&keep.id===h?keep:null);else{g=null;h==='stickers'?album():h==='grownups'?grown():farm()}}
 const go=h=>{location.hash===('#'+h)?route():location.hash=h};
 addEventListener('hashchange',()=>route());
+/* stop the browser scrolling, zooming or showing its magnifier while a finger is drawing or rubbing */
+const onArt=e=>e.target.closest?.('.pad,.paper');
+for(const t of ['touchstart','touchmove'])document.addEventListener(t,e=>{if(onArt(e)&&e.cancelable)e.preventDefault()},{passive:false});
+for(const t of ['gesturestart','gesturechange','dblclick'])document.addEventListener(t,e=>{if($('play'))e.preventDefault()},{passive:false});
 new MutationObserver(()=>{if($('farm'))farm()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 $('home').onclick=()=>{if(!(g?.id==='draw'&&artBack()))go('farm')};$('album').onclick=()=>go('stickers');$('grown').onclick=()=>go('grownups');
 $('sound').onclick=()=>{S.snd=!S.snd;if(!S.snd)hush();save();if(S.snd)pop()};
