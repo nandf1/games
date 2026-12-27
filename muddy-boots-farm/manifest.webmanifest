@@ -1,5 +1,5 @@
 {
-  "name": "Muddy Boots Farm", "short_name": "Muddy Boots", "description": "A free farm learning game for children aged 3 to 8. Wash animals, milk the cow, shear the sheep, drive the tractor, count, spell and more.",
+  "name": "Muddy Boots Farm", "short_name": "Muddy Boots", "description": "A free farm learning game for children aged 3 to 8. Wash animals, milk the cow, shear the sheep, drive the tractor, draw, colour, count and spell.",
   "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#74bb3f", "theme_color": "#5cc3f2",
   "categories": ["education", "kids", "games"],
   "icons": [

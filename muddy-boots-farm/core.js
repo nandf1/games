@@ -5,7 +5,7 @@ carrot:'We eat the root of the carrot plant. It grows under the soil.',tomato:'A
 Object.assign(F,{dog:'Farm dogs can help to round up the sheep.',cat:'Farm cats keep mice away from the grain.',rabbit:'A rabbit’s teeth never stop growing, so it loves to chew.',tractor:'A tractor’s big back wheels stop it sinking in the mud.'});
 const stickers=Object.keys(F),PER=4;
 const N=k=>k[0].toUpperCase()+k.slice(1);
-const GAMES={wash:['Animal salon','Self-care habits: washing, hair, teeth and nails','yard'],milk:['Milk the cow','Counting, full and empty, what milk makes','barn'],shear:['Woolly sheep','Mixing colours and finishing patterns','meadow'],tractor:['Tractor tracks','Early writing: lines, numbers and letters','field'],feed:['Hungry pets','What animals eat','barn'],honey:['Busy bee','Colours, number order, counting in steps','garden'],eggs:['Count eggs','Counting, adding, taking away, sharing','coop'],grow:['Grow food','What a plant needs, in order','field'],hands:['Wash hands','The steps of good handwashing','yard'],sounds:['Who said moo?','Listening and first reading','meadow'],gives:['Who made it?','Where food and wool come from','shop'],spell:['Mud spelling','Letters, first sounds and spelling','mud']};
+const GAMES={draw:['Art barn','Drawing shapes, holding a pencil, colours and imagination','barn'],wash:['Animal salon','Self-care habits: washing, hair, teeth and nails','yard'],milk:['Milk the cow','Counting, full and empty, what milk makes','barn'],shear:['Woolly sheep','Mixing colours and finishing patterns','meadow'],tractor:['Tractor tracks','Early writing: lines, numbers and letters','field'],feed:['Hungry pets','What animals eat','barn'],honey:['Busy bee','Colours, number order, counting in steps','garden'],eggs:['Count eggs','Counting, adding, taking away, sharing','coop'],grow:['Grow food','What a plant needs, in order','field'],hands:['Wash hands','The steps of good handwashing','yard'],sounds:['Who said moo?','Listening and first reading','meadow'],gives:['Who made it?','Where food and wool come from','shop'],spell:['Mud spelling','Letters, first sounds and spelling','mud']};
 const HANDSON=['wash','milk','shear','tractor','honey','hands','feed','grow'];
 const LV=[['Little','3 to 4'],['Middle','5 to 6'],['Big','7 to 8']];
 const $=i=>document.getElementById(i),view=$('view');
@@ -40,7 +40,7 @@ function bar(){$('stars').textContent=S.stars;$('sound').setAttribute('aria-pres
 /* ---------- game shell ---------- */
 const LEN={wash:8,milk:4,shear:4,tractor:4,honey:4};
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4l9 8-9 8"/></svg>';
-function start(id,keep){hush();g=keep||{id,i:0,ok:0};ask()}
+function start(id,keep){hush();if(id==='draw'){g={id};return artMenu()}g=keep||{id,i:0,ok:0};ask()}
 function ask(){
  hush();g.clean=true;g.done=false;const n=LEN[g.id]||5;
  if(g.i>=n)return finish(n);

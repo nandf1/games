@@ -108,3 +108,35 @@ header>*{pointer-events:auto}
 .skill{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:2px solid var(--mud2)}
 .skill small{font-size:15px;color:#f3d6b6}.skill .bar{grid-column:1/-1;height:12px;border-radius:9px;background:var(--mud2);overflow:hidden}.skill .bar i{display:block;height:100%;background:var(--sun)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bub,.conf{display:none}}
+/* art barn */
+.spot[data-go=draw]{grid-column:1/-1}
+@media(min-width:600px){.spot{height:calc((100vh - 200px)/5);min-height:140px}}
+@media(min-width:820px) and (orientation:landscape){.spots{grid-template-columns:repeat(5,minmax(0,1fr))}.spot{height:calc((100vh - 190px)/3);min-height:136px}.spot[data-go=draw]{grid-column:span 3}.spot:nth-child(n){top:0}.spot b{font-size:clamp(14px,1.700vw,19px)}}
+.shelf{flex:1;min-height:0;overflow:auto;padding:6px max(12px,2vw) 24px;-webkit-overflow-scrolling:touch}
+.shelf h2{color:#fff8ea;font-size:clamp(22px,5vw,30px);text-shadow:0 3px 0 #3b1e0e;margin:14px 0 8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+.cards .opt{min-width:0;font-size:16px;line-height:1.15}.cards .opt svg{width:100%}
+@media(min-width:700px){.cards{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+.frame{padding:7px;border:7px solid #c98a48;border-radius:6px;background:#fff;box-shadow:0 5px 0 #6b3b1a}.frame:nth-child(odd){transform:rotate(-1.500deg)}.frame:nth-child(even){transform:rotate(1.500deg)}
+.frame img,.art-look img{display:block;width:100%}.art-look img{border:10px solid #c98a48;border-radius:6px;margin-bottom:14px;max-height:56vh;object-fit:contain}.art-look p{margin:10px 0 0;min-height:24px}
+#play.studio{display:grid;gap:8px;padding:68px 10px 12px;grid-template:"ask" auto "paper" minmax(0,1fr) "cols" auto "tools" auto/minmax(0,1fr)}
+#play.studio>.bg{grid-area:auto;position:absolute}
+.studio .ask{grid-area:ask;margin-top:0}.studio .mas{width:62px;height:64px}.studio .ask p{padding:9px 14px;font-size:clamp(17px,4.200vw,22px)}
+.paperbox{grid-area:paper;container-type:size;display:grid;place-items:center}
+.paper{position:relative;width:min(100cqw,100cqh);height:min(100cqw,100cqh);background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 0 0 6px #c98a48,0 0 0 9px #6b3b1a,0 9px 0 6px #0003;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+.paper canvas,.paper svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.guide{animation:march .7s linear infinite}@keyframes march{to{stroke-dashoffset:-8}}
+.cols,.tools{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-content:center;z-index:3}
+.cols{grid-area:cols;padding-top:6px}.tools{grid-area:tools}
+.tb{width:46px;height:46px;border-radius:14px;padding:5px;background:var(--card);border:3px solid #e9b765;box-shadow:0 3px 0 #6b3b1a;display:grid;place-items:center}
+.tb svg{width:100%;height:100%}.tb i{border-radius:50%;background:#3b1e0e;display:block}.tb:disabled{opacity:.4}
+.tb[aria-pressed=true]{background:#ffd95c;border-color:#fff;box-shadow:0 0 0 3px #3b1e0e}
+.tb.hang{background:#4fae2f;border-color:#fff}
+.sw{width:38px;height:44px;border-radius:12px 12px 18px 18px;background:var(--s);border:3px solid #fff8ea;box-shadow:0 0 0 2px #6b3b1a,0 4px 0 1px #6b3b1a}
+.sw[aria-pressed=true]{transform:translateY(-6px) scale(1.080);box-shadow:0 0 0 4px #3b1e0e}
+.tracing .tools{gap:14px;align-items:center;min-height:66px}.meter.still{position:relative;bottom:auto;width:min(260px,46vw)}
+@media(orientation:landscape) and (min-width:700px){#play.studio{grid-template:"tools ask cols" auto "tools paper cols" minmax(0,1fr)/auto minmax(0,1fr) auto}.studio .tools{width:112px;gap:9px}.studio .cols{width:104px;gap:9px}.studio .tb{width:50px;height:50px}.studio .sw{width:44px;height:44px}
+#play.studio.tracing{grid-template:"ask" auto "paper" minmax(0,1fr) "tools" auto/minmax(0,1fr)}.tracing .tools{width:auto}}
+@media(orientation:landscape) and (min-width:700px) and (max-height:640px){.studio .tb{width:42px;height:42px}.studio .sw{width:42px;height:36px}.studio .tools,.studio .cols{gap:6px;width:98px}}
+@media(orientation:landscape) and (min-width:1000px) and (min-height:700px){.studio .tb{width:58px;height:58px}.studio .tools{width:128px}.studio .sw{width:50px;height:52px}.studio .cols{width:112px}}
+@media(orientation:portrait) and (min-width:700px){.studio .tb{width:56px;height:56px}.studio .sw{width:44px;height:52px}}
