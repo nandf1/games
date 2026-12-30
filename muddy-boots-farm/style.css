@@ -159,3 +159,25 @@ body{position:fixed;inset:0;height:auto;overflow:hidden auto;overscroll-behavior
 @media(orientation:portrait) and (max-width:699px) and (max-height:700px){#play.studio{gap:5px;padding-bottom:8px;padding-top:64px}.studio .ask{height:52px}.studio .ask p{max-height:52px;font-size:16px;padding:5px 13px}.studio .mas{width:48px;height:50px}.studio .cols{height:84px}.studio .sw{width:37px;height:35px}.studio .tools{gap:5px}.studio .tb{width:41px;height:39px}.studio .st{width:39px}.tracing .tools{height:66px;min-height:66px}}
 @media(orientation:landscape) and (min-width:560px) and (max-height:500px){.tracing .tools{height:auto;min-height:0}}
 @media(orientation:portrait) and (min-width:700px){.studio .cols{height:70px}}
+/* newer games */
+@media(min-width:600px){.spot{height:calc((100vh - 200px)/7);min-height:127px}}
+@media(min-width:820px) and (orientation:landscape){.spot{height:calc((100vh - 190px)/4);min-height:132px}.spot[data-go=draw]{grid-column:span 2}}
+.spot em{position:absolute;right:-13px;top:-15px;font:400 13px/1 "Titan One",sans-serif;background:#e4392b;color:#fff;border:2px solid #fff;border-radius:12px;padding:4px 7px;transform:rotate(9deg)}
+.mem{display:grid;gap:10px;justify-content:center;align-content:center}
+.card{width:var(--z);height:var(--z);padding:0;position:relative;border-radius:20px;transition:transform .16s}
+.card:active{transform:scale(.95)}
+.card span{position:absolute;inset:0;border-radius:20px;border:4px solid #fff8ea;box-shadow:0 5px 0 #6b3b1a;display:grid;place-items:center;transition:transform .16s ease-in-out;overflow:hidden}
+.card .bk{background:repeating-linear-gradient(45deg,#2f8f86 0 12px,#36a096 12px 24px);transition-delay:.16s}.card .bk svg{width:90%}
+.card .ft{background:var(--card);border-color:#e9b765;transform:scaleX(0)}.card .ft svg{width:88%;height:88%}.card .ft b{font-family:"Titan One",sans-serif;font-weight:400}
+.card.up .bk{transform:scaleX(0);transition-delay:0s}.card.up .ft{transform:none;transition-delay:.16s}.card:not(.up) .ft{transition-delay:0s}
+.card.hit .ft{background:#ffe07a;border-color:#fff}
+.bandrow{display:flex;align-items:flex-end;justify-content:center;gap:clamp(5px,1.500vw,16px);width:min(860px,100%);height:min(82%,430px)}
+.bell{flex:1;max-width:160px;height:var(--h);min-height:150px;padding:4px;border-radius:22px;background:linear-gradient(#ffffff55,#ffffff00 40%),var(--b);border:5px solid #fff8ea;box-shadow:0 8px 0 #6b3b1a;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.bell svg{width:100%;max-height:70%}.bell i{width:18px;height:18px;border-radius:50%;background:#fff8ea;box-shadow:inset 0 0 0 5px #6b3b1a;margin-bottom:10px;flex:none}
+.bell.hitb{animation:ring .42s}@keyframes ring{0%{transform:translateY(7px) scale(1.060);filter:brightness(1.450)}}
+.bell.glow{outline:7px solid #ffe07a;outline-offset:3px;animation:pulse .8s ease-in-out infinite}
+.notes{display:flex;gap:7px;justify-content:center;width:100%}.notes i{width:16px;height:16px;border-radius:50%;border:3px solid #fff8ea;background:#3b1e0e88}.notes i.on{background:var(--b);transform:scale(1.250)}
+.order{position:absolute;left:10px;top:4px;background:#fff8ea;border:4px solid #e9b765;border-radius:14px;padding:4px 12px;transform:rotate(-3deg);z-index:2;pointer-events:none}.order span{display:flex;align-items:center;gap:6px;font:400 28px/1.1 "Titan One",sans-serif}.order svg{width:38px}
+.opt.top{flex:0 1 104px;font-size:15px;min-height:74px}.opt.top svg{width:52px}
+.tp{cursor:pointer}.bake{animation:bake 1.300s}@keyframes bake{50%{filter:brightness(1.250) saturate(1.300)}}
+@media(max-height:600px) and (orientation:landscape){.opt.top{min-height:56px;padding:2px 6px}.opt.top svg{width:34px}}
